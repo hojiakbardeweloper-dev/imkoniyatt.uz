@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Imkoniyat | Professional ta'lim platformasi</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i> Tun rejimi
+    </button>
+
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h2>IMKONIYAT</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-link active" data-page="home"><i class="fas fa-home"></i> Bosh sahifa</a></li>
+            <li><a href="#" class="nav-link" data-page="courses"><i class="fas fa-book-open"></i> Kurslar</a></li>
+            <li><a href="#" class="nav-link" data-page="about"><i class="fas fa-info-circle"></i> Biz haqimizda</a></li>
+        </ul>
+        <div class="mobile-menu" id="mobileMenu"><span></span><span></span><span></span></div>
+    </nav>
+
+    <main>
+        <!-- BOSH SAHIFA -->
+        <div id="home-page" class="page active-page">
+            <div class="hero">
+                <div class="hero-content">
+                    <div class="hero-badge"><i class="fas fa-star"></i> PROFESSIONAL TA'LIM</div>
+                    <h1>Kelajakni <span class="gradient-text">bugun</span> yarating</h1>
+                    <p><i class="fas fa-video"></i> 882+ video darslar | <i class="fas fa-globe"></i> 7 ta kurs | <i class="fas fa-users"></i> 2000+ o'quvchilar</p>
+                    <button class="btn-primary" id="exploreBtn">Boshlash <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><span class="stat-number">882+</span><span class="stat-label">Video darslar</span></div>
+                    <div class="stat"><span class="stat-number">7</span><span class="stat-label">Yo'nalishlar</span></div>
+                    <div class="stat"><span class="stat-number">2000+</span><span class="stat-label">O'quvchilar</span></div>
+                </div>
+            </div>
+            <div class="features">
+                <div class="feature-card"><i class="fas fa-lock-open feature-icon"></i><h3>To'liq ochiq</h3><p>Barcha darslar bepul</p></div>
+                <div class="feature-card"><i class="fas fa-play-circle feature-icon"></i><h3>YouTube video</h3><p>Sifatli darslar</p></div>
+                <div class="feature-card"><i class="fas fa-chalkboard-user feature-icon"></i><h3>Speaking focus</h3><p>Suhbatlashishni o'rganing</p></div>
+            </div>
+        </div>
+
+        <!-- KURSLAR SAHIFASI (Qiziqarli kurs ham shu ichida) -->
+        <div id="courses-page" class="page">
+            <div class="courses-header">
+                <h2 style="color:rgb(0, 0, 0)">Bizning <span class="gradient-text" >kurslar</span></h2>
+                <p><i class="fas fa-arrow-down"></i> Kursni tanlang</p>
+            </div>
+            <div class="courses-grid" id="coursesGrid"></div>
+            <div id="coursePanelContainer"></div>
+        </div>
+
+        <!-- BIZ HAQIMIZDA -->
+        <div id="about-page" class="page">
+            <div class="about-container">
+                <i class="fas fa-graduation-cap about-icon"></i>
+                <h2>Imkoniyat <span class="gradient-text">haqida</span></h2>
+                <p>Biz professional ta'limni hamma uchun qulay va samarali qilish maqsadida tashkil etilgan platformamiz. va siz biz haqimizda yangiliklarni bilmoqchi bolsangiz telegram chennelimizga qoshiling agar biror bir savolingiz bolsa pastdagi raqamga qongiroq  qiling</p>
+                <div class="contact-info">
+                    <div class="contact-item"><i class="fas fa-phone"></i> <a href="tel:+998918767936">+998 91 876 79 36</a></div>
+                    <div class="contact-item" ><i class="fas fa-envelope"></i> <a href="https://t.me/+UcbcRlOaPFw2ZjIy">info@imkoniyat.uz</a></div>
+               
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p><i class="far fa-copyright"></i> 2026 IMKONIYAT | Professional ta'lim platformasi</p>
+    </footer>
+
+    <script src="ALTS.JS"></script>
+</body>
+</html>
